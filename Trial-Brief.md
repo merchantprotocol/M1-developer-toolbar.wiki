@@ -29,3 +29,9 @@ Our goal is simple, create a wizard interface for users that will verify that th
 ### Roadmap
 
 The module that we need to focus on first is our Warehouse module. The structure should be capable of accepting any number of modules that we may wish to add. This tool should carry with it the uninstall sql files for the warehouse module initially and be capable for us to add sql scripts for other modules as we need to add them.
+
+### Procedures
+
+Throughout this process you should be posting commits to the repo, providing feedback on the issues and adding data to the wiki as necessary. Branch the repository as per our scrum procedures before you begin doing anything to the code. Use the Git Issues to communicate your deliverables and don't forget to communicate over slack as well.
+
+There is no deadline for this project, but I encourage you to communicate early and often (not just when you’ve got something that’s pixel perfect).

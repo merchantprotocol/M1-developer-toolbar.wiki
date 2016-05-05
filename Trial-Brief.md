@@ -13,14 +13,19 @@ Our goal is simple, create a wizard interface for users that will verify that th
 ### Requirements
 
 ##### We need an installation wizard
+
  - Step one should check that the users server has all of the requirements for Magento
  - Step two should check that the users store is ready for a module to be installed. (correct permissions, cache off, compiler off, etc..)
  - Step three should let the user select the zip file that they've received from us and then install that module.
+
 ##### We need an installation diagnostics tool
+
  - This tool should check to see which modules are installed and verify that all files exist.
  - This tool should check to make sure that all database alterations and additions exist.
  - This tool should pull from the module conflicts and alert the user if any rewrites need to be fixed.
+
 ##### We need an uninstall diagnostics tool
+
  - This tool will check to make sure that the store is ready for a module to be uninstalled. (correct permissions, cache off, compiler off, etc..)
  - This tool should let the user select one of our modules to be uninstalled.
  - This tool should check to make sure that all files were removed properly

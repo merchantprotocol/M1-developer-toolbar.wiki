@@ -6,6 +6,8 @@ This is a living document that should be updated by all developers on an ongoing
 
 #### Mid-term Goals (3 - 9 months)
 
+[[Diagnostics]] The initial dashboard/diagnostics tab will audit the db tables and rewrites to ensure that everything is ready to operate properly.
+
 #### Long-term Goals (9 - 24 months)
 
 #### Ideas
